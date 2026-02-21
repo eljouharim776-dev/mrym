@@ -1,0 +1,15 @@
+noBtn.addEventlistener("mouseover", () => {
+    const newX = Math.floor(Math.random() *
+                            questionContainer.offsetwidth);
+ const newY = Math.floor(Math.random() *
+                        questionContainer.offsetwidth);
+    noBtn.style.left = `&{newX}px`;
+    noBtn.style.top = `&{newY}px`;
+});
+yesBtn.addEvenListener("click", () => {
+    const timeoutId= setTimeout(() => {
+        heartLoader.style.display = "none";
+        resultContainer.style.display = "inherit";
+        gifResult.play();
+  }, 3000);
+});
